@@ -16,4 +16,4 @@ Use a compatible 16-bit DOS environment, such as DOSBox with MASM/TASM or an app
 
 The original source was preserved with student IDs removed. No emulator execution was performed in the preparation environment.
 
-Original collaborative coursework by Yuval Volevich and a course partner at SCE. Review course publication rules and coauthor permission before public release.
+Original collaborative coursework by Yuval Volevich and a course partner at SCE. Publication permission was confirmed by the contributor.
